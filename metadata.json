@@ -1,0 +1,6 @@
+{
+  "name": "今天吃什麼？",
+  "description": "免後端的餐廳轉盤抽選工具，支援多條件交集篩選、Canvas 轉盤動畫與音效、口袋名單 CRUD、歷史用餐紀錄與 JSON 備份還原。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
